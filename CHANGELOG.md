@@ -2,6 +2,33 @@
 
 All notable changes to Hyde Music. Downloads are on the [Releases](https://github.com/Hyde-OpenSource/Hyde-Music-Andorid/releases) page.
 
+## 6.6.0 — 2026-12-23
+
+Songs play and download again, earbuds are handled better, and the player is smoother.
+
+### Fixed
+
+- **Songs not playing or downloading.** YouTube refused some of the session IDs the app uses, and the app kept a refused one for up to an hour. It now gets a new one straight away.
+- **Playback getting stuck.** Play works again after an error, playback carries on over mobile data when Wi-Fi drops, and the last song you tap is the one that plays.
+- **Earbuds.** Hyde no longer stays silent after another sound, such as your earbuds' connection prompt, turned it down. *Play On* now lists your connected earbuds and shows where the music is going. Pressing play resumes your last queue even when Hyde is closed. Wired earbud buttons keep working after you type in a text box.
+- **Downloads.** Partly streamed songs download fully, failed downloads start clean, and the Downloads page updates without a restart.
+- **Display glitches.** Titles no longer show through the mini player and tab bar, the empty gap on Home is gone, blurred lyrics are not cut off, and covers no longer stay blurry.
+
+### New
+
+- Swipe the cover to change songs, with the next cover in view. Swipe it up for lyrics.
+- Drag the mini player up to open the player; it follows your finger.
+- Hold next or previous to move through a song. Hold the elapsed time to restart it.
+- Pinch playlist grids to change the number of columns.
+- Tapping the cover now opens the album. To open lyrics instead, turn on *Tap artwork for lyrics* in Settings.
+
+### Faster
+
+- The player, Home, Library and Settings do much less drawing work.
+
+Install over your existing Hyde Music to keep your library, playlists, downloads and settings.
+Android 8.0 or newer. ARM64 suits almost every phone; choose Universal if unsure.
+
 ## 6.5.0 — 2026-11-01
 
 Artwork, Liquid Glass, and listening together.
