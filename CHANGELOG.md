@@ -2,6 +2,17 @@
 
 All notable changes to Hyde Music. Downloads are on the [Releases](https://github.com/Hyde-OpenSource/Hyde-Music-Andorid/releases) page.
 
+## 6.6.2.1 — 2026-12-25
+
+Music plays in Bluetooth earbuds with the Studio enhancer on, and the home screen widgets work again.
+
+### Fixed
+
+- **No sound in earbuds.** On some phones, turning on *Studio enhancer* or the equalizer made Hyde silent in Bluetooth earbuds while the phone speaker still worked. Both now use a different Android sound effect that plays on earbuds too. The bass boost may sound slightly different from before.
+- **Widget buttons.** Next and Previous did nothing while Hyde was closed, and Android then shut the app down. They now start the music.
+- **Widget forgot the song.** After an update or a restart it said "Not playing". It now keeps your last song and cover, also offline. If nothing has been played yet, Play opens Hyde. After this update the widget shows your song once you play something.
+- **Find widget.** It now closes the full player, so you see the Find page.
+
 ## 6.6.1 — 2026-12-24
 
 Songs start in about a second again.

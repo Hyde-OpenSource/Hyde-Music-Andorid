@@ -2,7 +2,7 @@
 
 A modern, fast and elegant music streaming app for Android, with a Liquid Glass interface, word-by-word lyrics and no ads.
 
-**Latest: [Version 6.6.1](https://github.com/Hyde-OpenSource/Hyde-Music-Andorid/releases/latest)** · Also on [Windows & Linux](https://github.com/Hyde-OpenSource/Hyde-Music-Desktop) · [Website](https://www.hydeos.tech/music-docs.html) · [Changelog](CHANGELOG.md)
+**Latest: [Version 6.6.2.1](https://github.com/Hyde-OpenSource/Hyde-Music-Andorid/releases/latest)** · Also on [Windows & Linux](https://github.com/Hyde-OpenSource/Hyde-Music-Desktop) · [Website](https://www.hydeos.tech/music-docs.html) · [Changelog](CHANGELOG.md)
 
 <p align="center">
   <img src="screenshots/lyrics.jpg" width="200" alt="Word-by-word lyrics">
@@ -13,7 +13,13 @@ A modern, fast and elegant music streaming app for Android, with a Liquid Glass 
 
 ---
 
-## ✨ What's new in 6.6.1
+## ✨ What's new in 6.6.2.1
+
+* Fixed silence in Bluetooth earbuds when *Studio enhancer* or the equalizer was on.
+* Home screen widgets work while Hyde is closed, and remember your last song and cover.
+* The *Find* widget always shows the Find page.
+
+### New in 6.6.1
 
 * Songs start in about a second again. YouTube had begun slowing down the way Hyde asked for them.
 * *Save to device* and *Watch video* work again.
@@ -60,7 +66,7 @@ Full notes: [CHANGELOG.md](CHANGELOG.md)
    * `HydeMusic-<version>-0-universal-release.apk` if you're not sure, or the arm64 one won't install
 3. Open the file and allow *Install unknown apps* for your browser or file manager if Android asks.
 
-Already on Hyde Music? Install 6.6.1 over your current version to keep your library, playlists, downloads and settings. The release uses the same Hyde Open Source signing key as 6.2.1.
+Already on Hyde Music? Install 6.6.2.1 over your current version to keep your library, playlists, downloads and settings. The release uses the same Hyde Open Source signing key as 6.2.1.
 
 **Verify a download (optional):** compare `sha256sum <file>.apk` with `SHA256SUMS` in the release.
 
