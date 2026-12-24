@@ -2,6 +2,19 @@
 
 All notable changes to Hyde Music. Downloads are on the [Releases](https://github.com/Hyde-OpenSource/Hyde-Music-Andorid/releases) page.
 
+## 6.6.1 — 2026-12-24
+
+Songs start in about a second again.
+
+### Fixed
+
+- **Songs stuck loading.** YouTube started slowing down the way Hyde asked for songs, so they paused every few seconds or never started. Hyde now asks in a way that gets full speed.
+- **Save to device** and **Watch video** work again.
+- **Dull sound on mobile data.** *Automatic* quality used the smallest file on mobile data. It now uses 128 kbps. To save data, choose *Data saver* in Settings.
+
+Install over your existing Hyde Music to keep your library, playlists, downloads and settings.
+Android 8.0 or newer. ARM64 suits almost every phone; choose Universal if unsure.
+
 ## 6.6.0 — 2026-12-23
 
 Songs play and download again, earbuds are handled better, and the player is smoother.
